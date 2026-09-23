@@ -27,7 +27,7 @@ module.exports = {
     new CleanWebpackPlugin(),
     new HtmlWebpackPlugin({
       template: './src/index.html',
-      title: 'Odin Todo Skeleton'
+      title: 'Odin Todo'
     })
   ]
 };
