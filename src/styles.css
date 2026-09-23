@@ -1,0 +1,17 @@
+:root{
+  --bg: #f6f6f6;
+  --accent: #2b7a78;
+}
+body{
+  font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+  margin: 0;
+  background: var(--bg);
+  color: #222;
+}
+#app{
+  max-width: 900px;
+  margin: 32px auto;
+  padding: 16px;
+  background: white;
+  box-shadow: 0 6px 20px rgba(0,0,0,0.08);
+}

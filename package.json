@@ -1,0 +1,26 @@
+{
+  "name": "odin-todo-skeleton",
+  "version": "0.1.0",
+  "description": "Skeleton for The Odin Project Todo List exercise",
+  "main": "dist/bundle.js",
+  "scripts": {
+    "build": "webpack --mode production",
+    "start": "webpack serve --mode development --open",
+    "dev": "webpack --mode development --watch"
+  },
+  "keywords": ["todo", "webpack", "odin"],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "date-fns": "^2.0.0"
+  },
+  "devDependencies": {
+    "webpack": "^5.0.0",
+    "webpack-cli": "^4.0.0",
+    "webpack-dev-server": "^4.0.0",
+    "style-loader": "^3.0.0",
+    "css-loader": "^6.0.0",
+    "html-webpack-plugin": "^5.0.0",
+    "clean-webpack-plugin": "^4.0.0"
+  }
+}
