@@ -2,10 +2,15 @@
 // This module is only responsible for rendering and UI interactions.
 // Keep event listeners here, not in the project or todo logic.
 
+//consts
 const appContainer = document.querySelector("#app");
-const editBtn = document.querySelector("#editButton");
+const editToDoBtn = document.querySelector("#editToDoButton");
+const editProjectBtn = document.querySelector("#editProjectButton");
 const saveBtn = document.querySelector("#saveButton");
 const deleteBtn = document.querySelector("#deleteButton");
+
+//event listeners
+editBtn.addEventListener("click", )
 
 export function renderApp(projects) {
   let container = appContainer
