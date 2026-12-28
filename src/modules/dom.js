@@ -5,8 +5,15 @@
 const appContainer = document.querySelector("#app");
 
 export function renderApp(projects) {
-  // TODO: select the #app container
   let container = appContainer
+  container.textContent = ""
+  // render header
+  const header = document.createElement('h1');
+  header.textContent = "Project List";
+  document.body.appendChild(header);
+  // Render Project List
+const listContainer = document.getElementById('projects');
+const projects = [];
   // TODO: render the header and project list
   // TODO: render each project's todo titles and due dates
   // TODO: show a placeholder for empty projects
