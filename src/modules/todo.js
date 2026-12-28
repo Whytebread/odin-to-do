@@ -21,7 +21,15 @@ export class Todo {
     this.completed = completed;
   }
 
-  // TODO: toggleComplete()
-  // TODO: updateTodo()
+  toggleComplete() {
+    if (this.completed === false) {
+      this.completed === true;
+    }
+  };
+
+  updateTodo() {
+    
+  }
+  
   // TODO: toJSON()
 }

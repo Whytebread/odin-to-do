@@ -3,6 +3,9 @@
 // Keep event listeners here, not in the project or todo logic.
 
 const appContainer = document.querySelector("#app");
+const editBtn = document.querySelector("#editButton");
+const saveBtn = document.querySelector("#saveButton");
+const deleteBtn = document.querySelector("#deleteButton");
 
 export function renderApp(projects) {
   let container = appContainer
@@ -10,16 +13,23 @@ export function renderApp(projects) {
   // render header
   const header = document.createElement('h1');
   header.textContent = "Project List";
-  document.body.appendChild(header);
   // Render Project List
-const listContainer = document.getElementById('projects');
-const projects = [];
-  // TODO: render the header and project list
+  const listContainer = document.createElement('div');
+  listContainer.id = 'projects';
+  container.appendChild(listContainer);
+  container.appendChild(header);
   // TODO: render each project's todo titles and due dates
+  projects.forEach((title, dueDate) => {
+    
+  });
+
   // TODO: show a placeholder for empty projects
+  if (listContainer = "") {
+
+  } 
 }
 
-export function bindUI(context) {
+export function bindUI() {
   // context: { projects, saveProjects }
   // TODO: handle project creation
   // TODO: handle todo creation
