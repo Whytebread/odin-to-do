@@ -9,7 +9,7 @@ const saveBtn = document.querySelector("#saveButton");
 const deleteBtn = document.querySelector("#deleteButton");
 
 //event listeners
-editBtn.addEventListener("click", )
+editBtn.addEventListener("click",)
 
 export function renderApp(projects) {
   let container = appContainer
@@ -24,13 +24,23 @@ export function renderApp(projects) {
   container.appendChild(header);
   // TODO: render each project's todo titles and due dates
   projects.forEach((title, dueDate) => {
-    
+    const title = document.createElement("h3");
+    const dueDate = document.createElement("p");
+    title.textContent = project.title;
+    dueDate.textContent = project.dueDate;
+    container.appendChild(title);
+    container.appendChild(dueDate);
   });
 
   // TODO: show a placeholder for empty projects
   if (listContainer = "") {
-
-  } 
+    const title = document.createElement("h3");
+    const dueDate = document.createElement("p");
+    title.textContent = "Example Title";
+    dueDate.textContent = "Example Date"
+    container.appendChild(title);
+    container.appendChild(dueDate);
+  }
 }
 
 export function bindUI() {
