@@ -35,5 +35,15 @@ export class Todo {
     if (notes !== undefined) this.notes = notes;
   }
   
-  // TODO: toJSON()
+  toJSON() {
+    return {
+      id: this.id,
+      title: this.title,
+      description: this.description,
+      dueDate: this.dueDate,
+      priority: this.priority,
+      notes: this.notes,
+      completed: this.completed,
+    };
+  }
 }
