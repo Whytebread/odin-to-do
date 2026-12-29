@@ -9,8 +9,19 @@ export class Project {
     this.todos = [];
   }
 
-  // TODO: addTodo()
-  // TODO: removeTodo()
-  // TODO: getTodoById()
-  // TODO: updateTodo()
+  addTodo(todo) {
+    this.todos.push(todo);
+  }
+
+  removeTo0do(todo) {
+    this.todos.splice(todo);
+  }
+
+  getTodoById(id) {
+    return this.todos.find(todo => todo.id === id);
+  }
+
+  updateTodo() {
+
+  }
 }
