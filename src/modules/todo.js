@@ -23,12 +23,16 @@ export class Todo {
 
   toggleComplete() {
     if (this.completed === false) {
-      this.completed === true;
+      this.completed = true;
     }
   };
 
-  updateTodo() {
-    
+  updateTodo({title, description, dueDate, priority, notes}) {
+    if (title !== undefined) this.title = title;
+    if (description !== undefined) this.description = description;
+    if (dueDate !== undefined) this.dueDate = dueDate;
+    if (priority !== undefined) this.priority = priority;
+    if (notes !== undefined) this.notes = notes;
   }
   
   // TODO: toJSON()
