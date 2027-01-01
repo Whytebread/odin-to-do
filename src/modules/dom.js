@@ -22,20 +22,20 @@ export function renderApp(projects) {
   // Render Project List
   const listContainer = document.createElement('div');
   listContainer.id = 'projects';
-  container.appendChild(listContainer);
-  container.appendChild(header);
+  listContainer.appendChild(listContainer);
+  listContainer.appendChild(header);
   // TODO: render each project's todo titles and due dates
   projects.forEach(project => {
     const title = document.createElement("h3");
     const dueDate = document.createElement("p");
-    title.textContent = project.title;
+    title.textContent = project.name;
     dueDate.textContent = project.dueDate;
-    container.appendChild(title);
-    container.appendChild(dueDate);
+    listContainer.appendChild(title);
+    listContainer.appendChild(dueDate);
   });
 
   // TODO: show a placeholder for empty projects
-  if (listContainer === "") {
+  if (listContainer.children.length === 0) {
     const title = document.createElement("h3");
     const dueDate = document.createElement("p");
     title.textContent = "Example Title";
@@ -46,7 +46,6 @@ export function renderApp(projects) {
 }
 
 export function bindUI() {
-  // context: { projects, saveProjects }
   // TODO: handle project creation
   // TODO: handle todo creation
   // TODO: handle edit/delete actions
