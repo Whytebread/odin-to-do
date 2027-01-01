@@ -9,7 +9,9 @@ const saveBtn = document.querySelector("#saveButton");
 const deleteBtn = document.querySelector("#deleteButton");
 
 //event listeners
-editBtn.addEventListener("click",)
+editToDoBtn.addEventListener("click",)
+saveBtn.addEventListener("click",)
+deleteBtn.addEventListener("click",)
 
 export function renderApp(projects) {
   let container = appContainer
@@ -23,7 +25,7 @@ export function renderApp(projects) {
   container.appendChild(listContainer);
   container.appendChild(header);
   // TODO: render each project's todo titles and due dates
-  projects.forEach((title, dueDate) => {
+  projects.forEach(project => {
     const title = document.createElement("h3");
     const dueDate = document.createElement("p");
     title.textContent = project.title;
@@ -33,7 +35,7 @@ export function renderApp(projects) {
   });
 
   // TODO: show a placeholder for empty projects
-  if (listContainer = "") {
+  if (listContainer === "") {
     const title = document.createElement("h3");
     const dueDate = document.createElement("p");
     title.textContent = "Example Title";
