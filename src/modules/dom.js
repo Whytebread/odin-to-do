@@ -5,13 +5,13 @@
 //consts
 const appContainer = document.querySelector("#app");
 const editToDoBtn = document.querySelector("#editToDoButton");
-const saveBtn = document.querySelector("#saveButton");
 const deleteBtn = document.querySelector("#deleteButton");
+const addBtn = document.querySelector("#addButton");
 
 //event listeners
-editToDoBtn.addEventListener("click",)
-saveBtn.addEventListener("click",)
-deleteBtn.addEventListener("click",)
+editToDoBtn.addEventListener("click", updateToDo());
+deleteBtn.addEventListener("click", removeToDo());
+addBtn.addEventListener("click", addToDo());
 
 export function renderApp(projects) {
   let container = appContainer
